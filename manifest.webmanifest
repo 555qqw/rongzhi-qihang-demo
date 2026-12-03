@@ -1,0 +1,21 @@
+{
+  "name": "融智启航 · 产业集群金融服务",
+  "short_name": "融智启航",
+  "description": "产业集群对公金融服务：账户、结算、融资、票据与政策一站办理。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F2F5F9",
+  "theme_color": "#063D2A",
+  "categories": ["finance", "business"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
